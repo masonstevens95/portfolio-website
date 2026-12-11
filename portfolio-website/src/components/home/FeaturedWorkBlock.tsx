@@ -43,11 +43,11 @@ const featuredProjects = [
     link: "/projects/picture-to-pixel-art",
   },
   {
-    title: "Guadalcanal Project",
+    title: "Słówka",
     description:
-      "An RTS game built in Godot to test the BMAD development method.",
-    image: "/assets/guadalcanal_placeholder.jpeg",
-    link: "/projects/guadalcanal",
+      "A web app for learning Polish: spaced repetition, real texts to read, and spoken scenes to act out.",
+    image: "/assets/slowka.jpg",
+    link: "/projects/slowka",
   },
   {
     title: "PR Reader VSCode Extension",
