@@ -46,11 +46,11 @@ const projects: ProjectEntry[] = [
     image: "/assets/single_line.png",
   },
   {
-    slug: "guadalcanal",
-    title: "Guadalcanal Project",
+    slug: "slowka",
+    title: "Słówka",
     description:
-      "An RTS game built in Godot to test the BMAD development method.",
-    image: "/assets/guadalcanal_placeholder.jpeg",
+      "A web app for learning Polish: spaced repetition, real texts to read, and spoken scenes to act out.",
+    image: "/assets/slowka.jpg",
   },
   {
     slug: "pr-reader-vscode",

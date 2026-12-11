@@ -7,7 +7,7 @@ import { YardenPage } from "./pages/projectPages/YardenPage";
 import { GaribaldiPage } from "./pages/projectPages/GaribaldiPage";
 import { CalculatorsPage } from "./pages/projectPages/CalculatorsPage";
 import { VespucciPage } from "./pages/projectPages/VespucciPage";
-import { GuadalcanalPage } from "./pages/projectPages/GuadalcanalPage";
+import { SlowkaPage } from "./pages/projectPages/SlowkaPage";
 import { PrReaderPage } from "./pages/projectPages/PrReaderPage";
 import { PicturePixelArtPage } from "./pages/projectPages/PicturePixelArtPage";
 import { VoiceGardenPage } from "./pages/projectPages/VoiceGardenPage";
@@ -37,7 +37,7 @@ function App() {
           element={<CalculatorsPage />}
         />
         <Route path="/projects/vespucci" element={<VespucciPage />} />
-        <Route path="/projects/guadalcanal" element={<GuadalcanalPage />} />
+        <Route path="/projects/slowka" element={<SlowkaPage />} />
         <Route
           path="/projects/pr-reader-vscode"
           element={<PrReaderPage />}
